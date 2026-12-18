@@ -74,20 +74,20 @@ function App() {
       {
         name: 'CSCamp18 Website',
         description: 'Website development for Computer Science Camp 18',
-        link: 'https://cscamp.net',
+        link: '#',
       },
       {
         name:'Robot Arm',
         description:`This project is a robotic arm control system developed using an ESP32 microcontroller, servo motors, joystick controller, and web interface
 The system supports multiple control modes including hardware control, WiFi web control, and record & replay mode.
 This project was created for robotics, IoT, and embedded system learning and research purposes.`,
-        link:'https://github.com/pannawat05/robotarm',
+        link:'https://www.github.com/pannawat05/robotarm',
       },
       {
-        name: 'URL shorterner',
+        name: 'ARMbot',
         description:
-          'A URL shortening service developed using the MERN stack, enabling users to convert long URLs into short, shareable links.',
-        link: 'http://shorturl.panplay-itgoeasy.xyz'
+          ' a 6-axis robotic arm that connects perception, decision-making, and motion in an automated pick-and-place system—from camera to gripper.',
+        link: 'https://armbot-project.onrender.com',
       }
     ]
   }
